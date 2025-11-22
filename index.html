@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rosen Couples Counselling - Premarital and marriage counseling in Vaughan, GTA">
+    <title>Rosen Couples Counselling | Marriage & Relationship Therapy</title>
+    <style>
+        :root {
+            --primary: #000000;  /* Dark blue */
+            --secondary: #e7eafd; /* Light blue */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,58,0.8), rgba(0,0,58,0.8)), url('https://www.rosencounselling.ca/wp-content/uploads/2025/01/professional-marriage-counsellor-and-a-couple.webp');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #d5d9f7;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(231,234,253,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Rosen <span>Counselling</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Strengthening Relationships Through Therapy</h2>
+            <p>Professional couples counseling services in Vaughan and the Greater Toronto Area</p>
+            <a href="tel:+14168585858" class="btn">Schedule a Session</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Strengthening Relationships Through Marriage Counselling</h1>
+
+<p>
+Maintaining a strong and healthy marriage can be challenging, and seeking professional <a href="https://www.rosencounselling.ca/marriage-counselling/" title="marriage counselling">marriage counselling</a> can be a transformative step for couples looking to improve communication, resolve conflicts, and deepen emotional intimacy. Rosen Counselling provides specialized services designed to help couples navigate relationship challenges, rebuild trust, and strengthen their bond. Whether partners are experiencing recurring disagreements, trust issues, or simply want to enhance their connection, marriage counselling offers a safe and structured environment for growth and healing.
+</p>
+        <img src="https://www.rosencounselling.ca/wp-content/uploads/2025/06/sft-vs-eft-vs-cbt-therapy.webp" alt="Couples counseling session" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+             </div>
+<h2>What is Marriage Counselling?</h2>
+<p>
+Marriage counselling is a type of therapy focused on improving the relationship between partners. It provides a safe space for couples to discuss sensitive issues openly, guided by trained professionals who offer insight and practical strategies. At Rosen Counselling, therapists help couples identify negative patterns, understand the root causes of conflicts, and develop effective communication skills. This structured approach allows couples to address challenges constructively, fostering mutual understanding and respect.
+</p>
+
+<h2>Benefits of Marriage Counselling</h2>
+<p>
+Engaging in marriage counselling offers numerous advantages that can significantly improve the quality and longevity of a relationship. Some key benefits include:
+</p>
+
+<ul>
+  <li><strong>Enhanced Communication:</strong> Learn to express thoughts and feelings clearly while listening actively to your partner.</li>
+  <li><strong>Conflict Resolution:</strong> Gain tools to resolve disagreements in a healthy and constructive manner.</li>
+  <li><strong>Rebuilding Trust:</strong> Address past hurts and establish a foundation of honesty and reliability.</li>
+  <li><strong>Strengthened Emotional Connection:</strong> Develop deeper intimacy and understanding, fostering a stronger bond.</li>
+  <li><strong>Personal Growth:</strong> Gain insight into one’s own behaviors and emotions, enhancing self-awareness and empathy within the relationship.</li>
+</ul>
+
+<p>
+These benefits empower couples to create a more balanced, harmonious, and fulfilling relationship, allowing them to navigate both present and future challenges effectively.
+</p>
+
+<h2>Who Can Benefit from Marriage Counselling?</h2>
+<p>
+Marriage counselling is valuable for couples at any stage of their relationship. Newlyweds, long-term partners, or couples experiencing major life transitions such as parenthood, relocation, or career changes can benefit from professional guidance. Additionally, couples facing ongoing conflict, emotional distance, or trust issues can gain clarity, support, and practical strategies through counselling. Rosen Counselling tailors each session to meet the specific needs and circumstances of the couple, ensuring a personalized and effective approach.
+</p>
+
+<h2>Therapeutic Approaches in Marriage Counselling</h2>
+<p>
+Rosen Counselling utilizes evidence-based therapeutic techniques to help couples achieve meaningful results. These approaches include:
+</p>
+
+<ul>
+  <li><strong>Emotionally Focused Therapy (EFT):</strong> Focuses on understanding and expressing emotions to strengthen emotional bonds between partners.</li>
+  <li><strong>Cognitive-Behavioral Therapy (CBT):</strong> Helps couples identify and modify negative thought patterns and behaviors affecting their relationship.</li>
+  <li><strong>Solution-Focused Therapy:</strong> Provides practical strategies to address issues efficiently and effectively.</li>
+  <li><strong>Communication Training:</strong> Guides couples in developing active listening skills, empathy, and effective problem-solving techniques.</li>
+</ul>
+
+<p>
+These approaches create a structured framework for couples to navigate conflicts, improve communication, and achieve lasting positive changes in their relationship.
+</p>
+
+<h2>Creating a Safe and Supportive Environment</h2>
+<p>
+A key component of successful marriage counselling is fostering a safe and supportive environment where couples feel comfortable expressing their thoughts and emotions. Rosen Counselling emphasizes trust, empathy, and confidentiality, allowing partners to explore sensitive topics without fear of judgment. This supportive atmosphere encourages open communication, fosters understanding, and facilitates healing and growth within the relationship.
+</p>
+
+<h2>Tips for Maximizing the Benefits of Counselling</h2>
+<p>
+To make the most of marriage counselling, couples should approach sessions with commitment, openness, and patience. Helpful strategies include:
+</p>
+
+<ul>
+  <li>Attend sessions regularly and engage fully in discussions.</li>
+  <li>Be honest and transparent about feelings, concerns, and expectations.</li>
+  <li>Practice active listening and empathy with your partner.</li>
+  <li>Implement strategies and exercises suggested by the therapist in daily life.</li>
+  <li>Recognize that meaningful change takes time and sustained effort.</li>
+</ul>
+
+<p>
+Following these practices ensures that couples can fully benefit from counselling and achieve lasting improvements in their relationship.
+</p>
+
+<h2>Conclusion</h2>
+<p>
+Marriage counselling at Rosen Counselling offers a structured, professional, and supportive approach to improving communication, resolving conflicts, and strengthening emotional intimacy. With experienced therapists, evidence-based techniques, and a safe environment, couples can navigate challenges effectively and build a resilient, fulfilling relationship. Engaging in counselling not only addresses immediate issues but also promotes long-term relationship growth, trust, and deeper connection between partners.
+</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Counseling Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-heart"></i>
+                <h3>Premarital Counseling</h3>
+                <p>Prepare for marriage with tools for communication and conflict resolution.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hands-helping"></i>
+                <h3>Couples Counselling</h3>
+                <p>Professional guidance to improve your relationship and resolve conflicts.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-comments"></i>
+                <h3>Couples Therapy Counseling</h3>
+                <p>Evidence-based approaches to strengthen your partnership.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-rings-wedding"></i>
+                <h3>Marriage Counselling</h3>
+                <p>Specialized support for married couples facing challenges.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-user-friends"></i>
+                <h3>Relationship Coaching</h3>
+                <p>Develop healthier patterns and deeper intimacy in your relationship.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Family Therapy</h3>
+                <p>Address family dynamics and improve overall household relationships.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">Take the first step toward a healthier relationship. Contact us to schedule your counseling session.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 (416) 858-5858</p>
+                <p><strong>Email:</strong> info@rosencounselling.ca</p>
+                <p><strong>Address:</strong> 123 Therapy Lane, Vaughan, ON L4K 1B2, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+14168585858" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2878.047244518494!2d-79.49148262525306!3d43.83411834071284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2eb699adb37d%3A0xe536c30134c7e02c!2sRosen%20Couples%20Counselling!5e0!3m2!1sen!2s!4v1737303586605!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Rosen Counselling</h3>
+                    <p>Specializing in couples therapy and relationship counseling in Vaughan and the GTA.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p>Premarital Counseling</p>
+                    <p>Couples Therapy</p>
+                    <p>Marriage Counseling</p>
+                    <p>Relationship Coaching</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>+1 (416) 858-5858</p>
+                    <p>info@rosencounselling.ca</p>
+                    <p>123 Therapy Lane</p>
+                    <p>Vaughan, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Rosen Couples Counselling. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
